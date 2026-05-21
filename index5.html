@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор | Денис Лях</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero { margin: 100px 0 80px; }
+        .project-category { color: var(--text-secondary); font-size: 14px; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 20px; }
+        .project-header-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; align-items: end; }
+        .project-title { font-size: clamp(50px, 7vw, 120px); line-height: 0.9; letter-spacing: -4px; margin: 0; }
+        .project-brief { font-size: 20px; color: #aaa; line-height: 1.6; }
+        .project-actions { margin-bottom: 80px; }
+        .btn-link { display: inline-block; padding: 20px 40px; background-color: var(--text-primary); color: var(--bg-color); text-decoration: none; font-weight: bold; border-radius: 2px; transition: 0.3s ease; }
+        .btn-link:hover { transform: translateY(-5px); background-color: var(--accent-color); }
+        
+        .project-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 80px 0; }
+        .gallery-item.wide { grid-column: span 2; }
+        .gallery-item img { width: 100%; display: block; background: #151515; border-radius: 4px; }
+
+        .details-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 100px; padding-top: 60px; border-top: 1px solid var(--border-color); }
+        .detail-item h4 { color: var(--text-muted); font-size: 12px; text-transform: uppercase; margin-bottom: 15px; }
+        .next-project { text-align: center; padding: 120px 0; border-top: 1px solid var(--border-color); }
+        .next-project a { font-size: 40px; color: #333; text-decoration: none; transition: 0.3s; }
+        .next-project a:hover { color: #fff; }
+    </style>
+</head>
+<body>
+    <header class="container">
+        <nav>
+            <a href="index.html" class="logo" style="color: white; text-decoration: none;">денис лях</a>
+            <a href="index.html" style="color: var(--text-secondary); text-decoration: none; font-size: 14px;">← назад до всіх робіт</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="project-hero">
+            <span class="project-category">Utility / Tool</span>
+            <div class="project-header-grid">
+                <h1 class="project-title">Калькулятор</h1>
+                <p class="project-brief">Це повноцінний калькулятор, стилістики iPhone. Проєкт став гарною практикою роботи з математичною логікою в JavaScript.</p>
+            </div>
+        </section>
+        <div class="project-actions">
+            <a href="https://hamgaa.github.io/calculatordenis/" target="_blank" class="btn-link">посилання на веб-сторінку →</a>
+        </div>
+
+        <div class="project-gallery">
+            <div class="gallery-item wide"><img src="img/calc1.png" alt="Загальний інтерфейс"></div>
+        </div>
+
+        <section class="details-grid">
+            <div class="detail-item"><h4>Моя роль</h4><p>JS Developer</p></div>
+            <div class="detail-item"><h4>Технології</h4><p>JavaScript, CSS Grid</p></div>
+            <div class="detail-item"><h4>Рік</h4><p>2025</p></div>
+        </section>
+        <div class="next-project">
+            <p style="color: #555; margin-bottom: 20px;">Дякую за перегляд</p>
+            <a href="index.html">Повернутися на головну ←</a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Денис Лях | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-main">
+        <div class="container header-container">
+            <span class="logo">денис лях</span>
+            
+            <div class="status-center">
+                <span class="status-dot">•</span> доступний для нових ідей
+            </div>
+            
+            <button class="menu-burger-btn" id="toggleMenu">
+                меню <span class="burger-icon">☰</span>
+            </button>
+        </div>
+
+        <div class="menu-dropdown" id="menuDropdown">
+            <div class="container dropdown-container">
+                <nav class="dropdown-nav">
+                    <a href="#about" class="menu-link">↳ Про мене</a>
+                    <a href="#works" class="menu-link">↳ Мої роботи</a>
+                    <a href="#services" class="menu-link">↳ Послуги та прайс</a>
+                    <a href="#contact" class="menu-link">↳ Написати мені</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="about-page-section" id="about">
+            <div class="hero">
+                <div class="profile-img">
+                    <img src="https://th.bing.com/th/id/R.f73e9eb3b237ee78a29605215ab3595a?rik=jwcbWv5NXV4mlw&pid=ImgRaw&r=0" alt="Денис Лях">
+                </div>
+                <div class="hero-text">
+                    <p class="subtitle">front-end developer</p>
+                    <h1>Денис Лях</h1>
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <div class="column">
+                    <h3>↳ Досвід</h3>
+                    <ul class="experience-list">
+                        <li>
+                            <p class="exp-title">Microsoft Office</p>
+                            <span class="year">2021 - 2022</span>
+                        </li>
+                        <li>
+                            <p class="exp-title">HTML/CSS/GRID/FLEXBOX</p>
+                            <span class="year">2022 - 2023</span>
+                        </li>
+                        <li>
+                            <p class="exp-title">JavaScript</p>
+                            <span class="year">2023 - 2026</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>↳ Про мене</h3>
+                    <p class="about-text">
+                        Драсьте. Я Денис Лях, випускник групи 22-1 ШКМ в Запоріжжі. В ШКМ я вивчав: як працювати з офісними програмами Microsoft Office, Web-Розробку: HTML, CSS, Grid, FlexBox і мову програмування — JavaScript. Я взагалі в тематиці ПК з 2020 року. Завжди був активним учнем і підтримував будь-яку ідею та двіж.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="works" id="works">
+            <h3>↳ Мої роботи</h3>
+            <div class="works-grid">
+                <a href="index2.html" class="work-card">
+                    <div class="work-img" style="background-color: #f7d73e;">
+                        <img src="img/barber1.png" alt="Барбершоп">
+                    </div>
+                    <div class="work-info">
+                        <span>Барбершоп</span>
+                        <span class="work-year">2025-26</span>
+                    </div>
+                </a>
+                <a href="index3.html" class="work-card">
+                    <div class="work-img" style="background-color: #f73e3e;">
+                        <img src="img/game2.png" alt="Гра в браузері">
+                    </div>
+                    <div class="work-info">
+                        <span>Гра в браузері</span>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
+                <a href="index4.html" class="work-card">
+                    <div class="work-img" style="background-color: #3e3e3e;">
+                        <img src="img/grow1.png" alt="Grow2Grow">
+                    </div>
+                    <div class="work-info">
+                        <span>Grow2Grow</span>
+                        <span class="work-year">2024-25</span>
+                    </div>
+                </a>
+                <a href="index5.html" class="work-card">
+                    <div class="work-img" style="background-color: #222;">
+                        <img src="img/calc1.png" alt="Калькулятор">
+                    </div>
+                    <div class="work-info">
+                        <span>Калькулятор</span>
+                        <span class="work-year">2025</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <h3>↳ Послуги та прайс</h3>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <span class="service-num">01 //</span>
+                        <h4 class="service-title">Написати сайт з нуля</h4>
+                    </div>
+                    <p class="service-desc">
+                        Повна розробка frontend-частини проєкту. Створення чистої, швидкої та адаптивної архітектури на HTML5, CSS3 (Flexbox/Grid) та сучасному JavaScript. Сайт буде ідеально виглядати як на смартфонах, так і на великих моніторах.
+                    </p>
+                    <div class="service-footer">
+                        <div class="price-block">
+                            <span class="price-label">Вартість розробки:</span>
+                            <span class="service-price">від $300</span>
+                        </div>
+                        <a href="#contact" class="service-order-btn">Замовити сайт →</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <span class="service-num">02 //</span>
+                        <h4 class="service-title">Зробити дизайн сайту</h4>
+                    </div>
+                    <p class="service-desc">
+                        Проєктування зручних та сучасних інтерфейсів у Figma. Створення унікальної UI/UX концепції з нуля, продумування логіки користувача, підбір шрифтів та фірмових кольорів під твою ідею чи бізнес.
+                    </p>
+                    <div class="service-footer">
+                        <div class="price-block">
+                            <span class="price-label">Вартість дизайну:</span>
+                            <span class="service-price">від $150</span>
+                        </div>
+                        <a href="#contact" class="service-order-btn">Замовити дизайн →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="contact" id="contact">
+    <h3>↳ Написати мені</h3>
+    <div class="contact-wrapper">
+        <form class="contact-form" action="https://formsubmit.co/dp884930@gmail.com" method="POST">
+            
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="window.location.href">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">Ім'я</label>
+                    <input type="text" id="firstName" name="Ім'я" required placeholder="Введіть ваше ім'я">
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Прізвище</label>
+                    <input type="text" id="lastName" name="Прізвище" required placeholder="Введіть ваше прізвище">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">Електронна пошта</label>
+                <input type="email" id="email" name="Email" required placeholder="name@example.com">
+            </div>
+            <div class="form-group">
+                <label for="message">Опис проєкту / Повідомлення</label>
+                <textarea id="message" name="Повідомлення" rows="4" required placeholder="Розкажіть коротко про вашу ідею..."></textarea>
+            </div>
+            <button type="submit" class="form-submit-btn">Надіслати повідомлення →</button>
+        </form>
+    </div>
+</section>
+    </main>
+
+    <footer class="container">
+        <div class="footer-bottom">
+            <span>© 2026</span>
+            <div class="socials">
+                <a href="https://www.linkedin.com/">LinkedIn</a>
+                <a href="https://github.com/hamgaa">GitHub</a>
+            </div>
+            <a href="#" class="back-to-top">Вгору ↑</a>
+        </div>
+    </footer>
+
+    <script>
+        const toggleMenuBtn = document.getElementById('toggleMenu');
+        const menuDropdown = document.getElementById('menuDropdown');
+        const menuLinks = document.querySelectorAll('.menu-link');
+
+        toggleMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            menuDropdown.classList.toggle('active');
+            toggleMenuBtn.innerHTML = menuDropdown.classList.contains('active') 
+                ? 'закрити <span class="burger-icon">✕</span>' 
+                : 'меню <span class="burger-icon">☰</span>';
+        });
+
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuDropdown.classList.remove('active');
+                toggleMenuBtn.innerHTML = 'меню <span class="burger-icon">☰</span>';
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!menuDropdown.contains(e.target) && e.target !== toggleMenuBtn) {
+                menuDropdown.classList.remove('active');
+                toggleMenuBtn.innerHTML = 'меню <span class="burger-icon">☰</span>';
+            }
+        });
+    </script>
+</body>
+</html>
